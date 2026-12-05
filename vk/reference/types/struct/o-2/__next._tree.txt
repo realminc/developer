@@ -1,0 +1,2 @@
+:HL["/developer/_next/static/chunks/1epcbnpbodg6z.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"vk","param":null,"prefetchHints":4192,"slots":{"children":{"name":"reference","param":null,"prefetchHints":4192,"slots":{"children":{"name":"symbol","param":{"type":"c","key":"types/struct/o-2","siblings":["modules","types"]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}}}},"staleTime":300,"buildId":"tuEJfKBIzxQhqpm6GER9K"}

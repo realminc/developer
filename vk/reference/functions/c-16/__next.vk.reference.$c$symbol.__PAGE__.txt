@@ -1,0 +1,280 @@
+1:"$Sreact.fragment"
+2:I[11542,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js","/developer/_next/static/chunks/3abw3xkte0_79.js","/developer/_next/static/chunks/1_m-ef-hqjlsl.js","/developer/_next/static/chunks/3w9rdhpd6ngp-.js"],"OaDocsLayout"]
+3:I[79108,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js","/developer/_next/static/chunks/3abw3xkte0_79.js","/developer/_next/static/chunks/1_m-ef-hqjlsl.js","/developer/_next/static/chunks/3w9rdhpd6ngp-.js"],"OaReferenceKindGlyph"]
+4:I[38286,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js","/developer/_next/static/chunks/3abw3xkte0_79.js","/developer/_next/static/chunks/1_m-ef-hqjlsl.js","/developer/_next/static/chunks/3w9rdhpd6ngp-.js"],"OaLineTable"]
+5:I[38286,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js","/developer/_next/static/chunks/3abw3xkte0_79.js","/developer/_next/static/chunks/1_m-ef-hqjlsl.js","/developer/_next/static/chunks/3w9rdhpd6ngp-.js"],"OaScrambleLink"]
+6:T521,<p>Call <code>vkCmdSetExtraPrimitiveOverestimationSizeEXT</code> using this context’s cached function pointer.</p>
+<h4>Errors</h4>
+<p>Reports a missing command or a negative native VkResult; non-error results are preserved.</p>
+<h4>Safety</h4>
+<p>The context and all handles must be live and belong to the same Vulkan
+implementation/device. Meet <code>vkCmdSetExtraPrimitiveOverestimationSizeEXT</code> valid usage, enabled API/extension/feature,
+pointer-chain lifetime, callback compatibility and host/GPU synchronization
+requirements. Native resources require explicit destruction after completion.</p>
+<p>Preserves native raw pointers, explicit counts, optional nulls and return values.
+The caller supplies correctly aligned live storage, initialized output-chain
+headers and every extent implied by native counts, strides or nested records.
+No allocation, retry, output initialization, ownership transfer or alias fallback
+occurs in this wrapper. Outputs, including partial outputs on native failure,
+remain caller-owned and must be inspected/cleaned up according to Vulkan.</p>
+<p><a href="https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetExtraPrimitiveOverestimationSizeEXT.html" rel="noopener noreferrer">Khronos reference: <code>vkCmdSetExtraPrimitiveOverestimationSizeEXT</code></a></p>
+1c:X
+21:X
+21:C
+0:{"buildId":"tuEJfKBIzxQhqpm6GER9K","data":[{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"children":["$","article",null,{"className":"prose vk-reference max-w-none","children":[["$","header",null,{"className":"not-prose mb-12 md:mb-16","children":[["$","h1",null,{"className":"mb-6 max-w-3xl text-3xl font-medium tracking-tight text-white md:text-4xl lg:text-5xl","children":"vk · Functions · C16"}],["$","p",null,{"className":"max-w-3xl text-base leading-relaxed text-realm-text-secondary md:text-lg","children":"16 public declarations with native signatures and source-owned contracts."}],["$","div",null,{"className":"mt-6 flex flex-wrap gap-2","children":[["$","$L3",null,{"kind":"function"}],["$","span",null,{"className":"rounded-full border px-3 py-1 text-[11px] font-medium uppercase tracking-[0.12em] border-white/10 bg-white/5 text-white/65","children":"Rust"}],["$","span",null,{"className":"rounded-full border px-3 py-1 text-[11px] font-medium uppercase tracking-[0.12em] border-amber-400/20 bg-amber-400/10 text-amber-200","children":"Experimental"}],null]}]]}],[["$","section","fn.cmd_set_extra_primitive_overestimation_size_ext",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.cmd_set_extra_primitive_overestimation_size_ext","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::cmd_set_extra_primitive_overestimation_size_ext"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn cmd_set_extra_primitive_overestimation_size_ext(\n    device: &Device,\n    command_buffer: CommandBuffer,\n    extra_primitive_overestimation_size: f32,\n) -> Result<(), CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L34312","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkCmdSetExtraPrimitiveOverestimationSizeEXT using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.cmd_set_extra_primitive_overestimation_size_ext.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.cmd_set_extra_primitive_overestimation_size_ext.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$6"}}]],[null,null,null]]}],"$L7","$L8","$L9","$La","$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15"],"$L16"]}]}],["$L17","$L18","$L19"],"$L1a"]}],"isPartial":"$@1b","staleTime":"$1c","varyParams":null},{"rsc":"$L1d","isPartial":"$@1e","staleTime":"$1c","varyParams":null},{"rsc":"$L1f","isPartial":"$@20","staleTime":"$1c","varyParams":"$21"},{"rsc":"$L22","isPartial":"$@23","staleTime":"$1c","varyParams":"$21"},{"rsc":"$L24","isPartial":"$@25","staleTime":"$1c","varyParams":"$21"},{"rsc":"$L26","isPartial":"$@27","staleTime":"$1c","varyParams":null}],"isUpgradeableISRFallback":false,"a":"$@28","rootVaryParams":null,"needsRuntimeRequest":"$@29"}
+38:I[58267,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js","/developer/_next/static/chunks/3abw3xkte0_79.js","/developer/_next/static/chunks/1_m-ef-hqjlsl.js","/developer/_next/static/chunks/3w9rdhpd6ngp-.js"],"OaScrambleNextLink"]
+39:I[97367,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js"],"OutletBoundary"]
+3a:"$Sreact.suspense"
+3c:I[97367,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js"],"ViewportBoundary"]
+3d:I[97367,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js"],"MetadataBoundary"]
+3e:I[27201,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js"],"IconMark"]
+3f:I[39756,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js"],"default"]
+40:I[37457,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js"],"default"]
+41:I[48824,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js","/developer/_next/static/chunks/3abw3xkte0_79.js","/developer/_next/static/chunks/1_m-ef-hqjlsl.js","/developer/_next/static/chunks/3w9rdhpd6ngp-.js"],"OaDocsLanguageProvider"]
+:HL["/developer/_next/static/chunks/1epcbnpbodg6z.css","style"]
+2a:T4f9,<p>Call <code>vkCmdSetFragmentShadingRateEnumNV</code> using this context’s cached function pointer.</p>
+<h4>Errors</h4>
+<p>Reports a missing command or a negative native VkResult; non-error results are preserved.</p>
+<h4>Safety</h4>
+<p>The context and all handles must be live and belong to the same Vulkan
+implementation/device. Meet <code>vkCmdSetFragmentShadingRateEnumNV</code> valid usage, enabled API/extension/feature,
+pointer-chain lifetime, callback compatibility and host/GPU synchronization
+requirements. Native resources require explicit destruction after completion.</p>
+<p>Preserves native raw pointers, explicit counts, optional nulls and return values.
+The caller supplies correctly aligned live storage, initialized output-chain
+headers and every extent implied by native counts, strides or nested records.
+No allocation, retry, output initialization, ownership transfer or alias fallback
+occurs in this wrapper. Outputs, including partial outputs on native failure,
+remain caller-owned and must be inspected/cleaned up according to Vulkan.</p>
+<p><a href="https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetFragmentShadingRateEnumNV.html" rel="noopener noreferrer">Khronos reference: <code>vkCmdSetFragmentShadingRateEnumNV</code></a></p>
+7:["$","section","fn.cmd_set_fragment_shading_rate_enum_nv",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.cmd_set_fragment_shading_rate_enum_nv","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::cmd_set_fragment_shading_rate_enum_nv"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn cmd_set_fragment_shading_rate_enum_nv(\n    device: &Device,\n    command_buffer: CommandBuffer,\n    shading_rate: FragmentShadingRateNV,\n    combiner_ops: *const FragmentShadingRateCombinerOpKHR,\n) -> Result<(), CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L36908","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkCmdSetFragmentShadingRateEnumNV using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.cmd_set_fragment_shading_rate_enum_nv.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.cmd_set_fragment_shading_rate_enum_nv.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2a"}}]],[null,null,null]]}]
+2b:T4ed,<p>Call <code>vkCmdSetFragmentShadingRateKHR</code> using this context’s cached function pointer.</p>
+<h4>Errors</h4>
+<p>Reports a missing command or a negative native VkResult; non-error results are preserved.</p>
+<h4>Safety</h4>
+<p>The context and all handles must be live and belong to the same Vulkan
+implementation/device. Meet <code>vkCmdSetFragmentShadingRateKHR</code> valid usage, enabled API/extension/feature,
+pointer-chain lifetime, callback compatibility and host/GPU synchronization
+requirements. Native resources require explicit destruction after completion.</p>
+<p>Preserves native raw pointers, explicit counts, optional nulls and return values.
+The caller supplies correctly aligned live storage, initialized output-chain
+headers and every extent implied by native counts, strides or nested records.
+No allocation, retry, output initialization, ownership transfer or alias fallback
+occurs in this wrapper. Outputs, including partial outputs on native failure,
+remain caller-owned and must be inspected/cleaned up according to Vulkan.</p>
+<p><a href="https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetFragmentShadingRateKHR.html" rel="noopener noreferrer">Khronos reference: <code>vkCmdSetFragmentShadingRateKHR</code></a></p>
+8:["$","section","fn.cmd_set_fragment_shading_rate_khr",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.cmd_set_fragment_shading_rate_khr","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::cmd_set_fragment_shading_rate_khr"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn cmd_set_fragment_shading_rate_khr(\n    device: &Device,\n    command_buffer: CommandBuffer,\n    p_fragment_size: *const Extent2D,\n    combiner_ops: *const FragmentShadingRateCombinerOpKHR,\n) -> Result<(), CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L36756","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkCmdSetFragmentShadingRateKHR using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.cmd_set_fragment_shading_rate_khr.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.cmd_set_fragment_shading_rate_khr.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2b"}}]],[null,null,null]]}]
+2c:T4b9,<p>Call <code>vkCmdSetFrontFace</code> using this context’s cached function pointer.</p>
+<h4>Errors</h4>
+<p>Reports a missing command or a negative native VkResult; non-error results are preserved.</p>
+<h4>Safety</h4>
+<p>The context and all handles must be live and belong to the same Vulkan
+implementation/device. Meet <code>vkCmdSetFrontFace</code> valid usage, enabled API/extension/feature,
+pointer-chain lifetime, callback compatibility and host/GPU synchronization
+requirements. Native resources require explicit destruction after completion.</p>
+<p>Preserves native raw pointers, explicit counts, optional nulls and return values.
+The caller supplies correctly aligned live storage, initialized output-chain
+headers and every extent implied by native counts, strides or nested records.
+No allocation, retry, output initialization, ownership transfer or alias fallback
+occurs in this wrapper. Outputs, including partial outputs on native failure,
+remain caller-owned and must be inspected/cleaned up according to Vulkan.</p>
+<p><a href="https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetFrontFace.html" rel="noopener noreferrer">Khronos reference: <code>vkCmdSetFrontFace</code></a></p>
+9:["$","section","fn.cmd_set_front_face",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.cmd_set_front_face","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::cmd_set_front_face"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn cmd_set_front_face(\n    device: &Device,\n    command_buffer: CommandBuffer,\n    front_face: FrontFace,\n) -> Result<(), CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L31208","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkCmdSetFrontFace using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.cmd_set_front_face.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.cmd_set_front_face.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2c"}}]],[null,null,null]]}]
+2d:T4c5,<p>Call <code>vkCmdSetFrontFaceEXT</code> using this context’s cached function pointer.</p>
+<h4>Errors</h4>
+<p>Reports a missing command or a negative native VkResult; non-error results are preserved.</p>
+<h4>Safety</h4>
+<p>The context and all handles must be live and belong to the same Vulkan
+implementation/device. Meet <code>vkCmdSetFrontFaceEXT</code> valid usage, enabled API/extension/feature,
+pointer-chain lifetime, callback compatibility and host/GPU synchronization
+requirements. Native resources require explicit destruction after completion.</p>
+<p>Preserves native raw pointers, explicit counts, optional nulls and return values.
+The caller supplies correctly aligned live storage, initialized output-chain
+headers and every extent implied by native counts, strides or nested records.
+No allocation, retry, output initialization, ownership transfer or alias fallback
+occurs in this wrapper. Outputs, including partial outputs on native failure,
+remain caller-owned and must be inspected/cleaned up according to Vulkan.</p>
+<p><a href="https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetFrontFaceEXT.html" rel="noopener noreferrer">Khronos reference: <code>vkCmdSetFrontFaceEXT</code></a></p>
+a:["$","section","fn.cmd_set_front_face_ext",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.cmd_set_front_face_ext","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::cmd_set_front_face_ext"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn cmd_set_front_face_ext(\n    device: &Device,\n    command_buffer: CommandBuffer,\n    front_face: FrontFace,\n) -> Result<(), CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L31272","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkCmdSetFrontFaceEXT using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.cmd_set_front_face_ext.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.cmd_set_front_face_ext.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2d"}}]],[null,null,null]]}]
+2e:T4f5,<p>Call <code>vkCmdSetLineRasterizationModeEXT</code> using this context’s cached function pointer.</p>
+<h4>Errors</h4>
+<p>Reports a missing command or a negative native VkResult; non-error results are preserved.</p>
+<h4>Safety</h4>
+<p>The context and all handles must be live and belong to the same Vulkan
+implementation/device. Meet <code>vkCmdSetLineRasterizationModeEXT</code> valid usage, enabled API/extension/feature,
+pointer-chain lifetime, callback compatibility and host/GPU synchronization
+requirements. Native resources require explicit destruction after completion.</p>
+<p>Preserves native raw pointers, explicit counts, optional nulls and return values.
+The caller supplies correctly aligned live storage, initialized output-chain
+headers and every extent implied by native counts, strides or nested records.
+No allocation, retry, output initialization, ownership transfer or alias fallback
+occurs in this wrapper. Outputs, including partial outputs on native failure,
+remain caller-owned and must be inspected/cleaned up according to Vulkan.</p>
+<p><a href="https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLineRasterizationModeEXT.html" rel="noopener noreferrer">Khronos reference: <code>vkCmdSetLineRasterizationModeEXT</code></a></p>
+b:["$","section","fn.cmd_set_line_rasterization_mode_ext",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.cmd_set_line_rasterization_mode_ext","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::cmd_set_line_rasterization_mode_ext"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn cmd_set_line_rasterization_mode_ext(\n    device: &Device,\n    command_buffer: CommandBuffer,\n    line_rasterization_mode: LineRasterizationModeEXT,\n) -> Result<(), CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L34662","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkCmdSetLineRasterizationModeEXT using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.cmd_set_line_rasterization_mode_ext.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.cmd_set_line_rasterization_mode_ext.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2e"}}]],[null,null,null]]}]
+2f:T4c1,<p>Call <code>vkCmdSetLineStipple</code> using this context’s cached function pointer.</p>
+<h4>Errors</h4>
+<p>Reports a missing command or a negative native VkResult; non-error results are preserved.</p>
+<h4>Safety</h4>
+<p>The context and all handles must be live and belong to the same Vulkan
+implementation/device. Meet <code>vkCmdSetLineStipple</code> valid usage, enabled API/extension/feature,
+pointer-chain lifetime, callback compatibility and host/GPU synchronization
+requirements. Native resources require explicit destruction after completion.</p>
+<p>Preserves native raw pointers, explicit counts, optional nulls and return values.
+The caller supplies correctly aligned live storage, initialized output-chain
+headers and every extent implied by native counts, strides or nested records.
+No allocation, retry, output initialization, ownership transfer or alias fallback
+occurs in this wrapper. Outputs, including partial outputs on native failure,
+remain caller-owned and must be inspected/cleaned up according to Vulkan.</p>
+<p><a href="https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLineStipple.html" rel="noopener noreferrer">Khronos reference: <code>vkCmdSetLineStipple</code></a></p>
+c:["$","section","fn.cmd_set_line_stipple",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.cmd_set_line_stipple","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::cmd_set_line_stipple"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn cmd_set_line_stipple(\n    device: &Device,\n    command_buffer: CommandBuffer,\n    line_stipple_factor: u32,\n    line_stipple_pattern: u16,\n) -> Result<(), CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L29782","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkCmdSetLineStipple using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.cmd_set_line_stipple.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.cmd_set_line_stipple.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2f"}}]],[null,null,null]]}]
+30:T4e5,<p>Call <code>vkCmdSetLineStippleEnableEXT</code> using this context’s cached function pointer.</p>
+<h4>Errors</h4>
+<p>Reports a missing command or a negative native VkResult; non-error results are preserved.</p>
+<h4>Safety</h4>
+<p>The context and all handles must be live and belong to the same Vulkan
+implementation/device. Meet <code>vkCmdSetLineStippleEnableEXT</code> valid usage, enabled API/extension/feature,
+pointer-chain lifetime, callback compatibility and host/GPU synchronization
+requirements. Native resources require explicit destruction after completion.</p>
+<p>Preserves native raw pointers, explicit counts, optional nulls and return values.
+The caller supplies correctly aligned live storage, initialized output-chain
+headers and every extent implied by native counts, strides or nested records.
+No allocation, retry, output initialization, ownership transfer or alias fallback
+occurs in this wrapper. Outputs, including partial outputs on native failure,
+remain caller-owned and must be inspected/cleaned up according to Vulkan.</p>
+<p><a href="https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLineStippleEnableEXT.html" rel="noopener noreferrer">Khronos reference: <code>vkCmdSetLineStippleEnableEXT</code></a></p>
+d:["$","section","fn.cmd_set_line_stipple_enable_ext",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.cmd_set_line_stipple_enable_ext","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::cmd_set_line_stipple_enable_ext"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn cmd_set_line_stipple_enable_ext(\n    device: &Device,\n    command_buffer: CommandBuffer,\n    stippled_line_enable: Bool32,\n) -> Result<(), CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L34729","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkCmdSetLineStippleEnableEXT using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.cmd_set_line_stipple_enable_ext.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.cmd_set_line_stipple_enable_ext.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$30"}}]],[null,null,null]]}]
+31:T4cd,<p>Call <code>vkCmdSetLineStippleEXT</code> using this context’s cached function pointer.</p>
+<h4>Errors</h4>
+<p>Reports a missing command or a negative native VkResult; non-error results are preserved.</p>
+<h4>Safety</h4>
+<p>The context and all handles must be live and belong to the same Vulkan
+implementation/device. Meet <code>vkCmdSetLineStippleEXT</code> valid usage, enabled API/extension/feature,
+pointer-chain lifetime, callback compatibility and host/GPU synchronization
+requirements. Native resources require explicit destruction after completion.</p>
+<p>Preserves native raw pointers, explicit counts, optional nulls and return values.
+The caller supplies correctly aligned live storage, initialized output-chain
+headers and every extent implied by native counts, strides or nested records.
+No allocation, retry, output initialization, ownership transfer or alias fallback
+occurs in this wrapper. Outputs, including partial outputs on native failure,
+remain caller-owned and must be inspected/cleaned up according to Vulkan.</p>
+<p><a href="https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLineStippleEXT.html" rel="noopener noreferrer">Khronos reference: <code>vkCmdSetLineStippleEXT</code></a></p>
+e:["$","section","fn.cmd_set_line_stipple_ext",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.cmd_set_line_stipple_ext","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::cmd_set_line_stipple_ext"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn cmd_set_line_stipple_ext(\n    device: &Device,\n    command_buffer: CommandBuffer,\n    line_stipple_factor: u32,\n    line_stipple_pattern: u16,\n) -> Result<(), CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L29928","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkCmdSetLineStippleEXT using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.cmd_set_line_stipple_ext.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.cmd_set_line_stipple_ext.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$31"}}]],[null,null,null]]}]
+32:T4cd,<p>Call <code>vkCmdSetLineStippleKHR</code> using this context’s cached function pointer.</p>
+<h4>Errors</h4>
+<p>Reports a missing command or a negative native VkResult; non-error results are preserved.</p>
+<h4>Safety</h4>
+<p>The context and all handles must be live and belong to the same Vulkan
+implementation/device. Meet <code>vkCmdSetLineStippleKHR</code> valid usage, enabled API/extension/feature,
+pointer-chain lifetime, callback compatibility and host/GPU synchronization
+requirements. Native resources require explicit destruction after completion.</p>
+<p>Preserves native raw pointers, explicit counts, optional nulls and return values.
+The caller supplies correctly aligned live storage, initialized output-chain
+headers and every extent implied by native counts, strides or nested records.
+No allocation, retry, output initialization, ownership transfer or alias fallback
+occurs in this wrapper. Outputs, including partial outputs on native failure,
+remain caller-owned and must be inspected/cleaned up according to Vulkan.</p>
+<p><a href="https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLineStippleKHR.html" rel="noopener noreferrer">Khronos reference: <code>vkCmdSetLineStippleKHR</code></a></p>
+f:["$","section","fn.cmd_set_line_stipple_khr",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.cmd_set_line_stipple_khr","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::cmd_set_line_stipple_khr"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn cmd_set_line_stipple_khr(\n    device: &Device,\n    command_buffer: CommandBuffer,\n    line_stipple_factor: u32,\n    line_stipple_pattern: u16,\n) -> Result<(), CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L29855","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkCmdSetLineStippleKHR using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.cmd_set_line_stipple_khr.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.cmd_set_line_stipple_khr.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$32"}}]],[null,null,null]]}]
+10:["$","section","fn.cmd_set_line_width",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.cmd_set_line_width","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::cmd_set_line_width"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn cmd_set_line_width(\n    device: &Device,\n    command_buffer: CommandBuffer,\n    line_width: f32,\n) -> Result<(), CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L4297","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkCmdSetLineWidth using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.cmd_set_line_width.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.cmd_set_line_width.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"<p>Call <code>vkCmdSetLineWidth</code> using this context’s cached function pointer.</p>\n<h4>Errors</h4>\n<p>Reports a missing command, invalid slice lengths/counts or a native error.</p>\n<h4>Safety</h4>\n<p>The context and all handles must be live and belong to the same Vulkan\nimplementation/device. Meet <code>vkCmdSetLineWidth</code> valid usage, enabled API/extension/feature,\npointer-chain lifetime, callback compatibility and host/GPU synchronization\nrequirements. Native resources require explicit destruction after completion.</p>\n<p><a href=\"https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLineWidth.html\" rel=\"noopener noreferrer\">Khronos reference: <code>vkCmdSetLineWidth</code></a></p>\n"}}]],[null,null,null]]}]
+33:T4d5,<p>Call <code>vkCmdSetLogicOpEnableEXT</code> using this context’s cached function pointer.</p>
+<h4>Errors</h4>
+<p>Reports a missing command or a negative native VkResult; non-error results are preserved.</p>
+<h4>Safety</h4>
+<p>The context and all handles must be live and belong to the same Vulkan
+implementation/device. Meet <code>vkCmdSetLogicOpEnableEXT</code> valid usage, enabled API/extension/feature,
+pointer-chain lifetime, callback compatibility and host/GPU synchronization
+requirements. Native resources require explicit destruction after completion.</p>
+<p>Preserves native raw pointers, explicit counts, optional nulls and return values.
+The caller supplies correctly aligned live storage, initialized output-chain
+headers and every extent implied by native counts, strides or nested records.
+No allocation, retry, output initialization, ownership transfer or alias fallback
+occurs in this wrapper. Outputs, including partial outputs on native failure,
+remain caller-owned and must be inspected/cleaned up according to Vulkan.</p>
+<p><a href="https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLogicOpEnableEXT.html" rel="noopener noreferrer">Khronos reference: <code>vkCmdSetLogicOpEnableEXT</code></a></p>
+11:["$","section","fn.cmd_set_logic_op_enable_ext",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.cmd_set_logic_op_enable_ext","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::cmd_set_logic_op_enable_ext"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn cmd_set_logic_op_enable_ext(\n    device: &Device,\n    command_buffer: CommandBuffer,\n    logic_op_enable: Bool32,\n) -> Result<(), CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L33863","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkCmdSetLogicOpEnableEXT using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.cmd_set_logic_op_enable_ext.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.cmd_set_logic_op_enable_ext.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$33"}}]],[null,null,null]]}]
+34:T4bd,<p>Call <code>vkCmdSetLogicOpEXT</code> using this context’s cached function pointer.</p>
+<h4>Errors</h4>
+<p>Reports a missing command or a negative native VkResult; non-error results are preserved.</p>
+<h4>Safety</h4>
+<p>The context and all handles must be live and belong to the same Vulkan
+implementation/device. Meet <code>vkCmdSetLogicOpEXT</code> valid usage, enabled API/extension/feature,
+pointer-chain lifetime, callback compatibility and host/GPU synchronization
+requirements. Native resources require explicit destruction after completion.</p>
+<p>Preserves native raw pointers, explicit counts, optional nulls and return values.
+The caller supplies correctly aligned live storage, initialized output-chain
+headers and every extent implied by native counts, strides or nested records.
+No allocation, retry, output initialization, ownership transfer or alias fallback
+occurs in this wrapper. Outputs, including partial outputs on native failure,
+remain caller-owned and must be inspected/cleaned up according to Vulkan.</p>
+<p><a href="https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetLogicOpEXT.html" rel="noopener noreferrer">Khronos reference: <code>vkCmdSetLogicOpEXT</code></a></p>
+12:["$","section","fn.cmd_set_logic_op_ext",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.cmd_set_logic_op_ext","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::cmd_set_logic_op_ext"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn cmd_set_logic_op_ext(\n    device: &Device,\n    command_buffer: CommandBuffer,\n    logic_op: LogicOp,\n) -> Result<(), CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L33212","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkCmdSetLogicOpEXT using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.cmd_set_logic_op_ext.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.cmd_set_logic_op_ext.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$34"}}]],[null,null,null]]}]
+35:T4e9,<p>Call <code>vkCmdSetPatchControlPointsEXT</code> using this context’s cached function pointer.</p>
+<h4>Errors</h4>
+<p>Reports a missing command or a negative native VkResult; non-error results are preserved.</p>
+<h4>Safety</h4>
+<p>The context and all handles must be live and belong to the same Vulkan
+implementation/device. Meet <code>vkCmdSetPatchControlPointsEXT</code> valid usage, enabled API/extension/feature,
+pointer-chain lifetime, callback compatibility and host/GPU synchronization
+requirements. Native resources require explicit destruction after completion.</p>
+<p>Preserves native raw pointers, explicit counts, optional nulls and return values.
+The caller supplies correctly aligned live storage, initialized output-chain
+headers and every extent implied by native counts, strides or nested records.
+No allocation, retry, output initialization, ownership transfer or alias fallback
+occurs in this wrapper. Outputs, including partial outputs on native failure,
+remain caller-owned and must be inspected/cleaned up according to Vulkan.</p>
+<p><a href="https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPatchControlPointsEXT.html" rel="noopener noreferrer">Khronos reference: <code>vkCmdSetPatchControlPointsEXT</code></a></p>
+13:["$","section","fn.cmd_set_patch_control_points_ext",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.cmd_set_patch_control_points_ext","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::cmd_set_patch_control_points_ext"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn cmd_set_patch_control_points_ext(\n    device: &Device,\n    command_buffer: CommandBuffer,\n    patch_control_points: u32,\n) -> Result<(), CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L32887","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkCmdSetPatchControlPointsEXT using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.cmd_set_patch_control_points_ext.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.cmd_set_patch_control_points_ext.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$35"}}]],[null,null,null]]}]
+36:T4ed,<p>Call <code>vkCmdSetPerformanceMarkerINTEL</code> using this context’s cached function pointer.</p>
+<h4>Errors</h4>
+<p>Reports a missing command or a negative native VkResult; non-error results are preserved.</p>
+<h4>Safety</h4>
+<p>The context and all handles must be live and belong to the same Vulkan
+implementation/device. Meet <code>vkCmdSetPerformanceMarkerINTEL</code> valid usage, enabled API/extension/feature,
+pointer-chain lifetime, callback compatibility and host/GPU synchronization
+requirements. Native resources require explicit destruction after completion.</p>
+<p>Preserves native raw pointers, explicit counts, optional nulls and return values.
+The caller supplies correctly aligned live storage, initialized output-chain
+headers and every extent implied by native counts, strides or nested records.
+No allocation, retry, output initialization, ownership transfer or alias fallback
+occurs in this wrapper. Outputs, including partial outputs on native failure,
+remain caller-owned and must be inspected/cleaned up according to Vulkan.</p>
+<p><a href="https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPerformanceMarkerINTEL.html" rel="noopener noreferrer">Khronos reference: <code>vkCmdSetPerformanceMarkerINTEL</code></a></p>
+14:["$","section","fn.cmd_set_performance_marker_intel",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.cmd_set_performance_marker_intel","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::cmd_set_performance_marker_intel"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn cmd_set_performance_marker_intel(\n    device: &Device,\n    command_buffer: CommandBuffer,\n    p_marker_info: *const PerformanceMarkerInfoINTEL<'_>,\n) -> Result<Result, CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L28927","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkCmdSetPerformanceMarkerINTEL using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.cmd_set_performance_marker_intel.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.cmd_set_performance_marker_intel.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$36"}}]],[null,null,null]]}]
+37:T4f5,<p>Call <code>vkCmdSetPerformanceOverrideINTEL</code> using this context’s cached function pointer.</p>
+<h4>Errors</h4>
+<p>Reports a missing command or a negative native VkResult; non-error results are preserved.</p>
+<h4>Safety</h4>
+<p>The context and all handles must be live and belong to the same Vulkan
+implementation/device. Meet <code>vkCmdSetPerformanceOverrideINTEL</code> valid usage, enabled API/extension/feature,
+pointer-chain lifetime, callback compatibility and host/GPU synchronization
+requirements. Native resources require explicit destruction after completion.</p>
+<p>Preserves native raw pointers, explicit counts, optional nulls and return values.
+The caller supplies correctly aligned live storage, initialized output-chain
+headers and every extent implied by native counts, strides or nested records.
+No allocation, retry, output initialization, ownership transfer or alias fallback
+occurs in this wrapper. Outputs, including partial outputs on native failure,
+remain caller-owned and must be inspected/cleaned up according to Vulkan.</p>
+<p><a href="https://docs.vulkan.org/refpages/latest/refpages/source/vkCmdSetPerformanceOverrideINTEL.html" rel="noopener noreferrer">Khronos reference: <code>vkCmdSetPerformanceOverrideINTEL</code></a></p>
+15:["$","section","fn.cmd_set_performance_override_intel",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.cmd_set_performance_override_intel","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::cmd_set_performance_override_intel"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn cmd_set_performance_override_intel(\n    device: &Device,\n    command_buffer: CommandBuffer,\n    p_override_info: *const PerformanceOverrideInfoINTEL<'_>,\n) -> Result<Result, CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L29064","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkCmdSetPerformanceOverrideINTEL using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.cmd_set_performance_override_intel.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.cmd_set_performance_override_intel.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$37"}}]],[null,null,null]]}]
+16:["$","div",null,{"className":"not-prose mt-10","children":["$","$L38",null,{"href":"/vk/reference","icon":"arrow","uppercase":false,"className":"text-sm text-white","children":"API reference"}]}]
+17:["$","script","script-0",{"src":"/developer/_next/static/chunks/3abw3xkte0_79.js","async":true}]
+18:["$","script","script-1",{"src":"/developer/_next/static/chunks/1_m-ef-hqjlsl.js","async":true}]
+19:["$","script","script-2",{"src":"/developer/_next/static/chunks/3w9rdhpd6ngp-.js","async":true}]
+1a:["$","$L39",null,{"children":["$","$3a",null,{"name":"Next.MetadataOutlet","children":"$@3b"}]}]
+1d:["$","$1","h",{"children":[null,["$","$L3c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3d",null,{"children":["$","$3a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"vk · Functions · C16 · VK | Realm Docs"}],["$","meta","1",{"name":"description","content":"Developer documentation for OA and Vk, with API references, tutorials, examples, and benchmarks."}],["$","meta","2",{"name":"keywords","content":"realm,Vulkan,GPU compute,GPU-first compute,documentation,machine learning,vision,audio,Ui,plotting,post-quantum,dilithium"}],["$","meta","3",{"property":"og:title","content":"Realm | Developer Documentation"}],["$","meta","4",{"property":"og:description","content":"Developer documentation for OA and Vk, with API references, tutorials, examples, and benchmarks."}],["$","meta","5",{"property":"og:url","content":"https://realminc.github.io/developer"}],["$","meta","6",{"property":"og:site_name","content":"Realm"}],["$","meta","7",{"property":"og:locale","content":"en_US"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","10",{"name":"twitter:title","content":"Realm | Developer Documentation"}],["$","meta","11",{"name":"twitter:description","content":"Developer documentation for OA and Vk, with API references, tutorials, examples, and benchmarks."}],["$","link","12",{"rel":"icon","href":"/developer/favicon.svg","type":"image/svg+xml"}],["$","link","13",{"rel":"icon","href":"/developer/favicon.ico","sizes":"any"}],["$","link","14",{"rel":"icon","href":"/developer/favicon-192.png","sizes":"192x192","type":"image/png"}],["$","link","15",{"rel":"icon","href":"/developer/favicon-512.png","sizes":"512x512","type":"image/png"}],["$","link","16",{"rel":"apple-touch-icon","href":"/developer/apple-touch-icon.png"}],["$","$L3e","17",{}]]}]}]}],null]}]
+1f:["$","$1","c",{"children":[null,["$","$L3f",null,{"parallelRouterKey":"children","template":["$","$L40",null,{}]}]]}]
+22:["$","$1","c",{"children":[null,["$","$L3f",null,{"parallelRouterKey":"children","template":["$","$L40",null,{}]}]]}]
+24:["$","$1","c",{"children":[null,["$","$L3f",null,{"parallelRouterKey":"children","template":["$","$L40",null,{}]}]]}]
+26:["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/developer/_next/static/chunks/1epcbnpbodg6z.css","precedence":"next"}],["$","script","script-0",{"src":"/developer/_next/static/chunks/0ehjiuuxbbhq9.js","async":true}],["$","script","script-1",{"src":"/developer/_next/static/chunks/3_1qqm7j1xc1-.js","async":true}]],["$","html",null,{"lang":"en","data-scroll-behavior":"smooth","children":["$","body",null,{"className":"bg-[#1a1a1a]","children":["$","$L41",null,{"children":["$","$L3f",null,{"parallelRouterKey":"children","template":["$","$L40",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]}]]}]
+3b:null
+29:true
+1c:300
+1c:C
+28:0
+1e:"$undefined"
+20:"$undefined"
+23:"$undefined"
+25:"$undefined"
+27:"$undefined"
+1b:"$undefined"

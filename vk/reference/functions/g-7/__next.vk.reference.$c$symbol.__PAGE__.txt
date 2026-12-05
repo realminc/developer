@@ -1,0 +1,280 @@
+1:"$Sreact.fragment"
+2:I[11542,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js","/developer/_next/static/chunks/3abw3xkte0_79.js","/developer/_next/static/chunks/1_m-ef-hqjlsl.js","/developer/_next/static/chunks/3w9rdhpd6ngp-.js"],"OaDocsLayout"]
+3:I[79108,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js","/developer/_next/static/chunks/3abw3xkte0_79.js","/developer/_next/static/chunks/1_m-ef-hqjlsl.js","/developer/_next/static/chunks/3w9rdhpd6ngp-.js"],"OaReferenceKindGlyph"]
+4:I[38286,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js","/developer/_next/static/chunks/3abw3xkte0_79.js","/developer/_next/static/chunks/1_m-ef-hqjlsl.js","/developer/_next/static/chunks/3w9rdhpd6ngp-.js"],"OaLineTable"]
+5:I[38286,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js","/developer/_next/static/chunks/3abw3xkte0_79.js","/developer/_next/static/chunks/1_m-ef-hqjlsl.js","/developer/_next/static/chunks/3w9rdhpd6ngp-.js"],"OaScrambleLink"]
+6:T4d1,<p>Call <code>vkGetImageViewHandleNVX</code> using this context’s cached function pointer.</p>
+<h4>Errors</h4>
+<p>Reports a missing command or a negative native VkResult; non-error results are preserved.</p>
+<h4>Safety</h4>
+<p>The context and all handles must be live and belong to the same Vulkan
+implementation/device. Meet <code>vkGetImageViewHandleNVX</code> valid usage, enabled API/extension/feature,
+pointer-chain lifetime, callback compatibility and host/GPU synchronization
+requirements. Native resources require explicit destruction after completion.</p>
+<p>Preserves native raw pointers, explicit counts, optional nulls and return values.
+The caller supplies correctly aligned live storage, initialized output-chain
+headers and every extent implied by native counts, strides or nested records.
+No allocation, retry, output initialization, ownership transfer or alias fallback
+occurs in this wrapper. Outputs, including partial outputs on native failure,
+remain caller-owned and must be inspected/cleaned up according to Vulkan.</p>
+<p><a href="https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageViewHandleNVX.html" rel="noopener noreferrer">Khronos reference: <code>vkGetImageViewHandleNVX</code></a></p>
+1c:X
+21:X
+21:C
+0:{"buildId":"tuEJfKBIzxQhqpm6GER9K","data":[{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"children":["$","article",null,{"className":"prose vk-reference max-w-none","children":[["$","header",null,{"className":"not-prose mb-12 md:mb-16","children":[["$","h1",null,{"className":"mb-6 max-w-3xl text-3xl font-medium tracking-tight text-white md:text-4xl lg:text-5xl","children":"vk · Functions · G7"}],["$","p",null,{"className":"max-w-3xl text-base leading-relaxed text-realm-text-secondary md:text-lg","children":"16 public declarations with native signatures and source-owned contracts."}],["$","div",null,{"className":"mt-6 flex flex-wrap gap-2","children":[["$","$L3",null,{"kind":"function"}],["$","span",null,{"className":"rounded-full border px-3 py-1 text-[11px] font-medium uppercase tracking-[0.12em] border-white/10 bg-white/5 text-white/65","children":"Rust"}],["$","span",null,{"className":"rounded-full border px-3 py-1 text-[11px] font-medium uppercase tracking-[0.12em] border-amber-400/20 bg-amber-400/10 text-amber-200","children":"Experimental"}],null]}]]}],[["$","section","fn.get_image_view_handle_nvx",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.get_image_view_handle_nvx","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::get_image_view_handle_nvx"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn get_image_view_handle_nvx(\n    device: &Device,\n    p_info: *const ImageViewHandleInfoNVX<'_>,\n) -> Result<u32, CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L27452","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkGetImageViewHandleNVX using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.get_image_view_handle_nvx.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.get_image_view_handle_nvx.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$6"}}]],[null,null,null]]}],"$L7","$L8","$L9","$La","$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15"],"$L16"]}]}],["$L17","$L18","$L19"],"$L1a"]}],"isPartial":"$@1b","staleTime":"$1c","varyParams":null},{"rsc":"$L1d","isPartial":"$@1e","staleTime":"$1c","varyParams":null},{"rsc":"$L1f","isPartial":"$@20","staleTime":"$1c","varyParams":"$21"},{"rsc":"$L22","isPartial":"$@23","staleTime":"$1c","varyParams":"$21"},{"rsc":"$L24","isPartial":"$@25","staleTime":"$1c","varyParams":"$21"},{"rsc":"$L26","isPartial":"$@27","staleTime":"$1c","varyParams":null}],"isUpgradeableISRFallback":false,"a":"$@28","rootVaryParams":null,"needsRuntimeRequest":"$@29"}
+38:I[58267,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js","/developer/_next/static/chunks/3abw3xkte0_79.js","/developer/_next/static/chunks/1_m-ef-hqjlsl.js","/developer/_next/static/chunks/3w9rdhpd6ngp-.js"],"OaScrambleNextLink"]
+39:I[97367,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js"],"OutletBoundary"]
+3a:"$Sreact.suspense"
+3c:I[97367,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js"],"ViewportBoundary"]
+3d:I[97367,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js"],"MetadataBoundary"]
+3e:I[27201,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js"],"IconMark"]
+3f:I[39756,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js"],"default"]
+40:I[37457,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js"],"default"]
+41:I[48824,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js","/developer/_next/static/chunks/3abw3xkte0_79.js","/developer/_next/static/chunks/1_m-ef-hqjlsl.js","/developer/_next/static/chunks/3w9rdhpd6ngp-.js"],"OaDocsLanguageProvider"]
+:HL["/developer/_next/static/chunks/1epcbnpbodg6z.css","style"]
+2a:T525,<p>Call <code>vkGetImageViewOpaqueCaptureDescriptorDataEXT</code> using this context’s cached function pointer.</p>
+<h4>Errors</h4>
+<p>Reports a missing command or a negative native VkResult; non-error results are preserved.</p>
+<h4>Safety</h4>
+<p>The context and all handles must be live and belong to the same Vulkan
+implementation/device. Meet <code>vkGetImageViewOpaqueCaptureDescriptorDataEXT</code> valid usage, enabled API/extension/feature,
+pointer-chain lifetime, callback compatibility and host/GPU synchronization
+requirements. Native resources require explicit destruction after completion.</p>
+<p>Preserves native raw pointers, explicit counts, optional nulls and return values.
+The caller supplies correctly aligned live storage, initialized output-chain
+headers and every extent implied by native counts, strides or nested records.
+No allocation, retry, output initialization, ownership transfer or alias fallback
+occurs in this wrapper. Outputs, including partial outputs on native failure,
+remain caller-owned and must be inspected/cleaned up according to Vulkan.</p>
+<p><a href="https://docs.vulkan.org/refpages/latest/refpages/source/vkGetImageViewOpaqueCaptureDescriptorDataEXT.html" rel="noopener noreferrer">Khronos reference: <code>vkGetImageViewOpaqueCaptureDescriptorDataEXT</code></a></p>
+7:["$","section","fn.get_image_view_opaque_capture_descriptor_data_ext",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.get_image_view_opaque_capture_descriptor_data_ext","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::get_image_view_opaque_capture_descriptor_data_ext"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn get_image_view_opaque_capture_descriptor_data_ext(\n    device: &Device,\n    p_info: *const ImageViewCaptureDescriptorDataInfoEXT<'_>,\n    p_data: *mut c_void,\n) -> Result<Result, CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L41105","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkGetImageViewOpaqueCaptureDescriptorDataEXT using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.get_image_view_opaque_capture_descriptor_data_ext.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.get_image_view_opaque_capture_descriptor_data_ext.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2a"}}]],[null,null,null]]}]
+8:["$","section","fn.get_instance_proc_addr",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.get_instance_proc_addr","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::get_instance_proc_addr"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn get_instance_proc_addr(\n    instance: &Instance,\n    name: &CStr,\n) -> PFN_vkVoidFunction","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/instance.rs#L194","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Resolve an instance command using this instance’s retained loader.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.get_instance_proc_addr.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.get_instance_proc_addr.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"<p>Resolve an instance command using this instance’s retained loader.</p>\n<h4>Safety</h4>\n<p>Cast to the command’s exact ABI, obey its enabled-version/extension\nrequirements and keep the instance and native library alive during use.</p>\n<p><a href=\"https://docs.vulkan.org/refpages/latest/refpages/source/vkGetInstanceProcAddr.html\" rel=\"noopener noreferrer\">Khronos reference: <code>vkGetInstanceProcAddr</code></a></p>\n"}}]],[null,null,null]]}]
+2b:T4e1,<p>Call <code>vkGetLatencyTimingsLegacyNV</code> using this context’s cached function pointer.</p>
+<h4>Errors</h4>
+<p>Reports a missing command or a negative native VkResult; non-error results are preserved.</p>
+<h4>Safety</h4>
+<p>The context and all handles must be live and belong to the same Vulkan
+implementation/device. Meet <code>vkGetLatencyTimingsLegacyNV</code> valid usage, enabled API/extension/feature,
+pointer-chain lifetime, callback compatibility and host/GPU synchronization
+requirements. Native resources require explicit destruction after completion.</p>
+<p>Preserves native raw pointers, explicit counts, optional nulls and return values.
+The caller supplies correctly aligned live storage, initialized output-chain
+headers and every extent implied by native counts, strides or nested records.
+No allocation, retry, output initialization, ownership transfer or alias fallback
+occurs in this wrapper. Outputs, including partial outputs on native failure,
+remain caller-owned and must be inspected/cleaned up according to Vulkan.</p>
+<p><a href="https://docs.vulkan.org/refpages/latest/refpages/source/vkGetLatencyTimingsLegacyNV.html" rel="noopener noreferrer">Khronos reference: <code>vkGetLatencyTimingsLegacyNV</code></a></p>
+9:["$","section","fn.get_latency_timings_legacy_nv",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.get_latency_timings_legacy_nv","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::get_latency_timings_legacy_nv"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn get_latency_timings_legacy_nv(\n    device: &Device,\n    p_timings: *mut c_void,\n) -> Result<(), CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L49168","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkGetLatencyTimingsLegacyNV using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.get_latency_timings_legacy_nv.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.get_latency_timings_legacy_nv.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2b"}}]],[null,null,null]]}]
+2c:T4c9,<p>Call <code>vkGetLatencyTimingsNV</code> using this context’s cached function pointer.</p>
+<h4>Errors</h4>
+<p>Reports a missing command or a negative native VkResult; non-error results are preserved.</p>
+<h4>Safety</h4>
+<p>The context and all handles must be live and belong to the same Vulkan
+implementation/device. Meet <code>vkGetLatencyTimingsNV</code> valid usage, enabled API/extension/feature,
+pointer-chain lifetime, callback compatibility and host/GPU synchronization
+requirements. Native resources require explicit destruction after completion.</p>
+<p>Preserves native raw pointers, explicit counts, optional nulls and return values.
+The caller supplies correctly aligned live storage, initialized output-chain
+headers and every extent implied by native counts, strides or nested records.
+No allocation, retry, output initialization, ownership transfer or alias fallback
+occurs in this wrapper. Outputs, including partial outputs on native failure,
+remain caller-owned and must be inspected/cleaned up according to Vulkan.</p>
+<p><a href="https://docs.vulkan.org/refpages/latest/refpages/source/vkGetLatencyTimingsNV.html" rel="noopener noreferrer">Khronos reference: <code>vkGetLatencyTimingsNV</code></a></p>
+a:["$","section","fn.get_latency_timings_nv",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.get_latency_timings_nv","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::get_latency_timings_nv"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn get_latency_timings_nv(\n    device: &Device,\n    swapchain: SwapchainKHR,\n    p_latency_marker_info: *mut GetLatencyMarkerInfoNV<'_>,\n) -> Result<(), CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L48832","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkGetLatencyTimingsNV using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.get_latency_timings_nv.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.get_latency_timings_nv.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2c"}}]],[null,null,null]]}]
+2d:T511,<p>Call <code>vkGetMemoryAndroidHardwareBufferANDROID</code> using this context’s cached function pointer.</p>
+<h4>Errors</h4>
+<p>Reports a missing command or a negative native VkResult; non-error results are preserved.</p>
+<h4>Safety</h4>
+<p>The context and all handles must be live and belong to the same Vulkan
+implementation/device. Meet <code>vkGetMemoryAndroidHardwareBufferANDROID</code> valid usage, enabled API/extension/feature,
+pointer-chain lifetime, callback compatibility and host/GPU synchronization
+requirements. Native resources require explicit destruction after completion.</p>
+<p>Preserves native raw pointers, explicit counts, optional nulls and return values.
+The caller supplies correctly aligned live storage, initialized output-chain
+headers and every extent implied by native counts, strides or nested records.
+No allocation, retry, output initialization, ownership transfer or alias fallback
+occurs in this wrapper. Outputs, including partial outputs on native failure,
+remain caller-owned and must be inspected/cleaned up according to Vulkan.</p>
+<p><a href="https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryAndroidHardwareBufferANDROID.html" rel="noopener noreferrer">Khronos reference: <code>vkGetMemoryAndroidHardwareBufferANDROID</code></a></p>
+b:["$","section","fn.get_memory_android_hardware_buffer_android",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.get_memory_android_hardware_buffer_android","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::get_memory_android_hardware_buffer_android"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn get_memory_android_hardware_buffer_android(\n    device: &Device,\n    p_info: *const MemoryGetAndroidHardwareBufferInfoANDROID<'_>,\n    p_buffer: *mut *mut AHardwareBuffer,\n) -> Result<Result, CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L22666","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkGetMemoryAndroidHardwareBufferANDROID using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.get_memory_android_hardware_buffer_android.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.get_memory_android_hardware_buffer_android.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2d"}}]],[null,null,null]]}]
+2e:T4b5,<p>Call <code>vkGetMemoryFdKHR</code> using this context’s cached function pointer.</p>
+<h4>Errors</h4>
+<p>Reports a missing command or a negative native VkResult; non-error results are preserved.</p>
+<h4>Safety</h4>
+<p>The context and all handles must be live and belong to the same Vulkan
+implementation/device. Meet <code>vkGetMemoryFdKHR</code> valid usage, enabled API/extension/feature,
+pointer-chain lifetime, callback compatibility and host/GPU synchronization
+requirements. Native resources require explicit destruction after completion.</p>
+<p>Preserves native raw pointers, explicit counts, optional nulls and return values.
+The caller supplies correctly aligned live storage, initialized output-chain
+headers and every extent implied by native counts, strides or nested records.
+No allocation, retry, output initialization, ownership transfer or alias fallback
+occurs in this wrapper. Outputs, including partial outputs on native failure,
+remain caller-owned and must be inspected/cleaned up according to Vulkan.</p>
+<p><a href="https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryFdKHR.html" rel="noopener noreferrer">Khronos reference: <code>vkGetMemoryFdKHR</code></a></p>
+c:["$","section","fn.get_memory_fd_khr",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.get_memory_fd_khr","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::get_memory_fd_khr"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn get_memory_fd_khr(\n    device: &Device,\n    p_get_fd_info: *const MemoryGetFdInfoKHR<'_>,\n    p_fd: *mut i32,\n) -> Result<Result, CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L13893","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkGetMemoryFdKHR using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.get_memory_fd_khr.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.get_memory_fd_khr.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2e"}}]],[null,null,null]]}]
+2f:T4dd,<p>Call <code>vkGetMemoryFdPropertiesKHR</code> using this context’s cached function pointer.</p>
+<h4>Errors</h4>
+<p>Reports a missing command or a negative native VkResult; non-error results are preserved.</p>
+<h4>Safety</h4>
+<p>The context and all handles must be live and belong to the same Vulkan
+implementation/device. Meet <code>vkGetMemoryFdPropertiesKHR</code> valid usage, enabled API/extension/feature,
+pointer-chain lifetime, callback compatibility and host/GPU synchronization
+requirements. Native resources require explicit destruction after completion.</p>
+<p>Preserves native raw pointers, explicit counts, optional nulls and return values.
+The caller supplies correctly aligned live storage, initialized output-chain
+headers and every extent implied by native counts, strides or nested records.
+No allocation, retry, output initialization, ownership transfer or alias fallback
+occurs in this wrapper. Outputs, including partial outputs on native failure,
+remain caller-owned and must be inspected/cleaned up according to Vulkan.</p>
+<p><a href="https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryFdPropertiesKHR.html" rel="noopener noreferrer">Khronos reference: <code>vkGetMemoryFdPropertiesKHR</code></a></p>
+d:["$","section","fn.get_memory_fd_properties_khr",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.get_memory_fd_properties_khr","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::get_memory_fd_properties_khr"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn get_memory_fd_properties_khr(\n    device: &Device,\n    handle_type: ExternalMemoryHandleTypeFlagBits,\n    fd: i32,\n    p_memory_fd_properties: *mut MemoryFdPropertiesKHR<'_>,\n) -> Result<Result, CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L13960","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkGetMemoryFdPropertiesKHR using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.get_memory_fd_properties_khr.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.get_memory_fd_properties_khr.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2f"}}]],[null,null,null]]}]
+30:T501,<p>Call <code>vkGetMemoryHostPointerPropertiesEXT</code> using this context’s cached function pointer.</p>
+<h4>Errors</h4>
+<p>Reports a missing command or a negative native VkResult; non-error results are preserved.</p>
+<h4>Safety</h4>
+<p>The context and all handles must be live and belong to the same Vulkan
+implementation/device. Meet <code>vkGetMemoryHostPointerPropertiesEXT</code> valid usage, enabled API/extension/feature,
+pointer-chain lifetime, callback compatibility and host/GPU synchronization
+requirements. Native resources require explicit destruction after completion.</p>
+<p>Preserves native raw pointers, explicit counts, optional nulls and return values.
+The caller supplies correctly aligned live storage, initialized output-chain
+headers and every extent implied by native counts, strides or nested records.
+No allocation, retry, output initialization, ownership transfer or alias fallback
+occurs in this wrapper. Outputs, including partial outputs on native failure,
+remain caller-owned and must be inspected/cleaned up according to Vulkan.</p>
+<p><a href="https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryHostPointerPropertiesEXT.html" rel="noopener noreferrer">Khronos reference: <code>vkGetMemoryHostPointerPropertiesEXT</code></a></p>
+e:["$","section","fn.get_memory_host_pointer_properties_ext",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.get_memory_host_pointer_properties_ext","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::get_memory_host_pointer_properties_ext"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn get_memory_host_pointer_properties_ext(\n    device: &Device,\n    handle_type: ExternalMemoryHandleTypeFlagBits,\n    p_host_pointer: *const c_void,\n    p_memory_host_pointer_properties: *mut MemoryHostPointerPropertiesEXT<'_>,\n) -> Result<Result, CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L21675","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkGetMemoryHostPointerPropertiesEXT using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.get_memory_host_pointer_properties_ext.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.get_memory_host_pointer_properties_ext.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$30"}}]],[null,null,null]]}]
+31:T4d9,<p>Call <code>vkGetMemoryMetalHandleEXT</code> using this context’s cached function pointer.</p>
+<h4>Errors</h4>
+<p>Reports a missing command or a negative native VkResult; non-error results are preserved.</p>
+<h4>Safety</h4>
+<p>The context and all handles must be live and belong to the same Vulkan
+implementation/device. Meet <code>vkGetMemoryMetalHandleEXT</code> valid usage, enabled API/extension/feature,
+pointer-chain lifetime, callback compatibility and host/GPU synchronization
+requirements. Native resources require explicit destruction after completion.</p>
+<p>Preserves native raw pointers, explicit counts, optional nulls and return values.
+The caller supplies correctly aligned live storage, initialized output-chain
+headers and every extent implied by native counts, strides or nested records.
+No allocation, retry, output initialization, ownership transfer or alias fallback
+occurs in this wrapper. Outputs, including partial outputs on native failure,
+remain caller-owned and must be inspected/cleaned up according to Vulkan.</p>
+<p><a href="https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryMetalHandleEXT.html" rel="noopener noreferrer">Khronos reference: <code>vkGetMemoryMetalHandleEXT</code></a></p>
+f:["$","section","fn.get_memory_metal_handle_ext",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.get_memory_metal_handle_ext","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::get_memory_metal_handle_ext"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn get_memory_metal_handle_ext(\n    device: &Device,\n    p_get_metal_handle_info: *const MemoryGetMetalHandleInfoEXT<'_>,\n    p_handle: *mut *mut c_void,\n) -> Result<Result, CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L49836","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkGetMemoryMetalHandleEXT using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.get_memory_metal_handle_ext.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.get_memory_metal_handle_ext.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$31"}}]],[null,null,null]]}]
+32:T501,<p>Call <code>vkGetMemoryMetalHandlePropertiesEXT</code> using this context’s cached function pointer.</p>
+<h4>Errors</h4>
+<p>Reports a missing command or a negative native VkResult; non-error results are preserved.</p>
+<h4>Safety</h4>
+<p>The context and all handles must be live and belong to the same Vulkan
+implementation/device. Meet <code>vkGetMemoryMetalHandlePropertiesEXT</code> valid usage, enabled API/extension/feature,
+pointer-chain lifetime, callback compatibility and host/GPU synchronization
+requirements. Native resources require explicit destruction after completion.</p>
+<p>Preserves native raw pointers, explicit counts, optional nulls and return values.
+The caller supplies correctly aligned live storage, initialized output-chain
+headers and every extent implied by native counts, strides or nested records.
+No allocation, retry, output initialization, ownership transfer or alias fallback
+occurs in this wrapper. Outputs, including partial outputs on native failure,
+remain caller-owned and must be inspected/cleaned up according to Vulkan.</p>
+<p><a href="https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryMetalHandlePropertiesEXT.html" rel="noopener noreferrer">Khronos reference: <code>vkGetMemoryMetalHandlePropertiesEXT</code></a></p>
+10:["$","section","fn.get_memory_metal_handle_properties_ext",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.get_memory_metal_handle_properties_ext","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::get_memory_metal_handle_properties_ext"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn get_memory_metal_handle_properties_ext(\n    device: &Device,\n    handle_type: ExternalMemoryHandleTypeFlagBits,\n    p_handle: *const c_void,\n    p_memory_metal_handle_properties: *mut MemoryMetalHandlePropertiesEXT<'_>,\n) -> Result<Result, CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L49905","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkGetMemoryMetalHandlePropertiesEXT using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.get_memory_metal_handle_properties_ext.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.get_memory_metal_handle_properties_ext.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$32"}}]],[null,null,null]]}]
+33:T4e1,<p>Call <code>vkGetMemoryNativeBufferOHOS</code> using this context’s cached function pointer.</p>
+<h4>Errors</h4>
+<p>Reports a missing command or a negative native VkResult; non-error results are preserved.</p>
+<h4>Safety</h4>
+<p>The context and all handles must be live and belong to the same Vulkan
+implementation/device. Meet <code>vkGetMemoryNativeBufferOHOS</code> valid usage, enabled API/extension/feature,
+pointer-chain lifetime, callback compatibility and host/GPU synchronization
+requirements. Native resources require explicit destruction after completion.</p>
+<p>Preserves native raw pointers, explicit counts, optional nulls and return values.
+The caller supplies correctly aligned live storage, initialized output-chain
+headers and every extent implied by native counts, strides or nested records.
+No allocation, retry, output initialization, ownership transfer or alias fallback
+occurs in this wrapper. Outputs, including partial outputs on native failure,
+remain caller-owned and must be inspected/cleaned up according to Vulkan.</p>
+<p><a href="https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryNativeBufferOHOS.html" rel="noopener noreferrer">Khronos reference: <code>vkGetMemoryNativeBufferOHOS</code></a></p>
+11:["$","section","fn.get_memory_native_buffer_ohos",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.get_memory_native_buffer_ohos","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::get_memory_native_buffer_ohos"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn get_memory_native_buffer_ohos(\n    device: &Device,\n    p_info: *const MemoryGetNativeBufferInfoOHOS<'_>,\n    p_buffer: *mut *mut OH_NativeBuffer,\n) -> Result<Result, CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L52794","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkGetMemoryNativeBufferOHOS using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.get_memory_native_buffer_ohos.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.get_memory_native_buffer_ohos.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$33"}}]],[null,null,null]]}]
+34:T4dd,<p>Call <code>vkGetMemoryRemoteAddressNV</code> using this context’s cached function pointer.</p>
+<h4>Errors</h4>
+<p>Reports a missing command or a negative native VkResult; non-error results are preserved.</p>
+<h4>Safety</h4>
+<p>The context and all handles must be live and belong to the same Vulkan
+implementation/device. Meet <code>vkGetMemoryRemoteAddressNV</code> valid usage, enabled API/extension/feature,
+pointer-chain lifetime, callback compatibility and host/GPU synchronization
+requirements. Native resources require explicit destruction after completion.</p>
+<p>Preserves native raw pointers, explicit counts, optional nulls and return values.
+The caller supplies correctly aligned live storage, initialized output-chain
+headers and every extent implied by native counts, strides or nested records.
+No allocation, retry, output initialization, ownership transfer or alias fallback
+occurs in this wrapper. Outputs, including partial outputs on native failure,
+remain caller-owned and must be inspected/cleaned up according to Vulkan.</p>
+<p><a href="https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryRemoteAddressNV.html" rel="noopener noreferrer">Khronos reference: <code>vkGetMemoryRemoteAddressNV</code></a></p>
+12:["$","section","fn.get_memory_remote_address_nv",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.get_memory_remote_address_nv","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::get_memory_remote_address_nv"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn get_memory_remote_address_nv(\n    device: &Device,\n    p_memory_get_remote_address_info: *const MemoryGetRemoteAddressInfoNV<'_>,\n    p_address: *mut RemoteAddressNV,\n) -> Result<Result, CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L14185","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkGetMemoryRemoteAddressNV using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.get_memory_remote_address_nv.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.get_memory_remote_address_nv.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$34"}}]],[null,null,null]]}]
+35:T4d9,<p>Call <code>vkGetMemoryWin32HandleKHR</code> using this context’s cached function pointer.</p>
+<h4>Errors</h4>
+<p>Reports a missing command or a negative native VkResult; non-error results are preserved.</p>
+<h4>Safety</h4>
+<p>The context and all handles must be live and belong to the same Vulkan
+implementation/device. Meet <code>vkGetMemoryWin32HandleKHR</code> valid usage, enabled API/extension/feature,
+pointer-chain lifetime, callback compatibility and host/GPU synchronization
+requirements. Native resources require explicit destruction after completion.</p>
+<p>Preserves native raw pointers, explicit counts, optional nulls and return values.
+The caller supplies correctly aligned live storage, initialized output-chain
+headers and every extent implied by native counts, strides or nested records.
+No allocation, retry, output initialization, ownership transfer or alias fallback
+occurs in this wrapper. Outputs, including partial outputs on native failure,
+remain caller-owned and must be inspected/cleaned up according to Vulkan.</p>
+<p><a href="https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryWin32HandleKHR.html" rel="noopener noreferrer">Khronos reference: <code>vkGetMemoryWin32HandleKHR</code></a></p>
+13:["$","section","fn.get_memory_win32_handle_khr",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.get_memory_win32_handle_khr","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::get_memory_win32_handle_khr"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn get_memory_win32_handle_khr(\n    device: &Device,\n    p_get_win32_handle_info: *const MemoryGetWin32HandleInfoKHR<'_>,\n    p_handle: *mut HANDLE,\n) -> Result<Result, CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L13737","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkGetMemoryWin32HandleKHR using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.get_memory_win32_handle_khr.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.get_memory_win32_handle_khr.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$35"}}]],[null,null,null]]}]
+36:T4d5,<p>Call <code>vkGetMemoryWin32HandleNV</code> using this context’s cached function pointer.</p>
+<h4>Errors</h4>
+<p>Reports a missing command or a negative native VkResult; non-error results are preserved.</p>
+<h4>Safety</h4>
+<p>The context and all handles must be live and belong to the same Vulkan
+implementation/device. Meet <code>vkGetMemoryWin32HandleNV</code> valid usage, enabled API/extension/feature,
+pointer-chain lifetime, callback compatibility and host/GPU synchronization
+requirements. Native resources require explicit destruction after completion.</p>
+<p>Preserves native raw pointers, explicit counts, optional nulls and return values.
+The caller supplies correctly aligned live storage, initialized output-chain
+headers and every extent implied by native counts, strides or nested records.
+No allocation, retry, output initialization, ownership transfer or alias fallback
+occurs in this wrapper. Outputs, including partial outputs on native failure,
+remain caller-owned and must be inspected/cleaned up according to Vulkan.</p>
+<p><a href="https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryWin32HandleNV.html" rel="noopener noreferrer">Khronos reference: <code>vkGetMemoryWin32HandleNV</code></a></p>
+14:["$","section","fn.get_memory_win32_handle_nv",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.get_memory_win32_handle_nv","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::get_memory_win32_handle_nv"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn get_memory_win32_handle_nv(\n    device: &Device,\n    memory: DeviceMemory,\n    handle_type: ExternalMemoryHandleTypeFlagsNV,\n    p_handle: *mut HANDLE,\n) -> Result<Result, CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L11229","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkGetMemoryWin32HandleNV using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.get_memory_win32_handle_nv.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.get_memory_win32_handle_nv.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$36"}}]],[null,null,null]]}]
+37:T501,<p>Call <code>vkGetMemoryWin32HandlePropertiesKHR</code> using this context’s cached function pointer.</p>
+<h4>Errors</h4>
+<p>Reports a missing command or a negative native VkResult; non-error results are preserved.</p>
+<h4>Safety</h4>
+<p>The context and all handles must be live and belong to the same Vulkan
+implementation/device. Meet <code>vkGetMemoryWin32HandlePropertiesKHR</code> valid usage, enabled API/extension/feature,
+pointer-chain lifetime, callback compatibility and host/GPU synchronization
+requirements. Native resources require explicit destruction after completion.</p>
+<p>Preserves native raw pointers, explicit counts, optional nulls and return values.
+The caller supplies correctly aligned live storage, initialized output-chain
+headers and every extent implied by native counts, strides or nested records.
+No allocation, retry, output initialization, ownership transfer or alias fallback
+occurs in this wrapper. Outputs, including partial outputs on native failure,
+remain caller-owned and must be inspected/cleaned up according to Vulkan.</p>
+<p><a href="https://docs.vulkan.org/refpages/latest/refpages/source/vkGetMemoryWin32HandlePropertiesKHR.html" rel="noopener noreferrer">Khronos reference: <code>vkGetMemoryWin32HandlePropertiesKHR</code></a></p>
+15:["$","section","fn.get_memory_win32_handle_properties_khr",{"className":"mb-16","children":[["$","h2",null,{"id":"fn.get_memory_win32_handle_properties_khr","children":[["$","span",null,{"className":"mr-3 inline-flex align-middle","children":["$","$L3",null,{"kind":"function","compact":true}]}],"vk::get_memory_win32_handle_properties_khr"]}],["$","$L4",null,{"layout":"contract","variant":"dark","signature":"pub unsafe fn get_memory_win32_handle_properties_khr(\n    device: &Device,\n    handle_type: ExternalMemoryHandleTypeFlagBits,\n    handle: HANDLE,\n    p_memory_win32_handle_properties: *mut MemoryWin32HandlePropertiesKHR<'_>,\n) -> Result<Result, CallError>","headerAction":["$","$L5",null,{"href":"https://github.com/realminc/vk/blob/v0.13.5/src/rs/command.gen.rs#L13806","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Source"}],"description":"Call vkGetMemoryWin32HandlePropertiesKHR using this context’s cached function pointer.","footer":["$","$L5",null,{"href":"https://docs.rs/vkrust/0.13.5+1.4.365/vk/fn.get_memory_win32_handle_properties_khr.html","target":"_blank","rel":"noreferrer","icon":"external","uppercase":false,"className":"inline-flex items-center gap-1 text-xs text-realm-text-muted no-underline transition-colors hover:text-white","children":"Published rustdoc"}]}],[["$","h3",null,{"id":"fn.get_memory_win32_handle_properties_khr.documentation","children":"Contract"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$37"}}]],[null,null,null]]}]
+16:["$","div",null,{"className":"not-prose mt-10","children":["$","$L38",null,{"href":"/vk/reference","icon":"arrow","uppercase":false,"className":"text-sm text-white","children":"API reference"}]}]
+17:["$","script","script-0",{"src":"/developer/_next/static/chunks/3abw3xkte0_79.js","async":true}]
+18:["$","script","script-1",{"src":"/developer/_next/static/chunks/1_m-ef-hqjlsl.js","async":true}]
+19:["$","script","script-2",{"src":"/developer/_next/static/chunks/3w9rdhpd6ngp-.js","async":true}]
+1a:["$","$L39",null,{"children":["$","$3a",null,{"name":"Next.MetadataOutlet","children":"$@3b"}]}]
+1d:["$","$1","h",{"children":[null,["$","$L3c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3d",null,{"children":["$","$3a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"vk · Functions · G7 · VK | Realm Docs"}],["$","meta","1",{"name":"description","content":"Developer documentation for OA and Vk, with API references, tutorials, examples, and benchmarks."}],["$","meta","2",{"name":"keywords","content":"realm,Vulkan,GPU compute,GPU-first compute,documentation,machine learning,vision,audio,Ui,plotting,post-quantum,dilithium"}],["$","meta","3",{"property":"og:title","content":"Realm | Developer Documentation"}],["$","meta","4",{"property":"og:description","content":"Developer documentation for OA and Vk, with API references, tutorials, examples, and benchmarks."}],["$","meta","5",{"property":"og:url","content":"https://realminc.github.io/developer"}],["$","meta","6",{"property":"og:site_name","content":"Realm"}],["$","meta","7",{"property":"og:locale","content":"en_US"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","10",{"name":"twitter:title","content":"Realm | Developer Documentation"}],["$","meta","11",{"name":"twitter:description","content":"Developer documentation for OA and Vk, with API references, tutorials, examples, and benchmarks."}],["$","link","12",{"rel":"icon","href":"/developer/favicon.svg","type":"image/svg+xml"}],["$","link","13",{"rel":"icon","href":"/developer/favicon.ico","sizes":"any"}],["$","link","14",{"rel":"icon","href":"/developer/favicon-192.png","sizes":"192x192","type":"image/png"}],["$","link","15",{"rel":"icon","href":"/developer/favicon-512.png","sizes":"512x512","type":"image/png"}],["$","link","16",{"rel":"apple-touch-icon","href":"/developer/apple-touch-icon.png"}],["$","$L3e","17",{}]]}]}]}],null]}]
+1f:["$","$1","c",{"children":[null,["$","$L3f",null,{"parallelRouterKey":"children","template":["$","$L40",null,{}]}]]}]
+22:["$","$1","c",{"children":[null,["$","$L3f",null,{"parallelRouterKey":"children","template":["$","$L40",null,{}]}]]}]
+24:["$","$1","c",{"children":[null,["$","$L3f",null,{"parallelRouterKey":"children","template":["$","$L40",null,{}]}]]}]
+26:["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/developer/_next/static/chunks/1epcbnpbodg6z.css","precedence":"next"}],["$","script","script-0",{"src":"/developer/_next/static/chunks/0ehjiuuxbbhq9.js","async":true}],["$","script","script-1",{"src":"/developer/_next/static/chunks/3_1qqm7j1xc1-.js","async":true}]],["$","html",null,{"lang":"en","data-scroll-behavior":"smooth","children":["$","body",null,{"className":"bg-[#1a1a1a]","children":["$","$L41",null,{"children":["$","$L3f",null,{"parallelRouterKey":"children","template":["$","$L40",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]}]]}]
+3b:null
+29:true
+1c:300
+1c:C
+28:0
+1e:"$undefined"
+20:"$undefined"
+23:"$undefined"
+25:"$undefined"
+27:"$undefined"
+1b:"$undefined"

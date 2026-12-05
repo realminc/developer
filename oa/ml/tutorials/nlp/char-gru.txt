@@ -1,0 +1,202 @@
+1:"$Sreact.fragment"
+2:I[48824,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js"],"OaDocsLanguageProvider"]
+3:I[39756,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js"],"default"]
+4:I[37457,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js"],"default"]
+6:I[97367,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+a:I[97367,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js"],"ViewportBoundary"]
+c:I[97367,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js"],"MetadataBoundary"]
+e:I[68027,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js"],"default",1]
+:HL["/developer/_next/static/chunks/1epcbnpbodg6z.css","style"]
+9:X
+0:{"P":null,"c":["","oa","ml","tutorials","nlp","char-gru"],"q":"","i":false,"f":[[["",{"children":["oa",{"children":["ml",{"children":["tutorials",{"children":["nlp",{"children":[["slug","char-gru","oc",[]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/developer/_next/static/chunks/1epcbnpbodg6z.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/developer/_next/static/chunks/0ehjiuuxbbhq9.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/developer/_next/static/chunks/3_1qqm7j1xc1-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-scroll-behavior":"smooth","children":["$","body",null,{"className":"bg-[#1a1a1a]","children":["$","$L2",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":["$L5",[["$","script","script-0",{"src":"/developer/_next/static/chunks/2c3uypkdz9p-f.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/developer/_next/static/chunks/1_m-ef-hqjlsl.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/developer/_next/static/chunks/3jz5a67n3prk_.js","async":true,"nonce":"$undefined"}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],{},null,false,null]},null,false,"$9"]},null,false,"$9"]},null,false,"$9"]},null,false,"$9"]},null,false,"$9"]},null,false,null],["$","$1","h",{"children":[null,["$","$La",null,{"children":"$Lb"}],["$","div",null,{"hidden":true,"children":["$","$Lc",null,{"children":["$","$7",null,{"name":"Next.Metadata","children":"$Ld"}]}]}],null]}],false]],"m":"$undefined","G":["$e",[["$","link","0",{"rel":"stylesheet","href":"/developer/_next/static/chunks/1epcbnpbodg6z.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"tuEJfKBIzxQhqpm6GER9K"}
+f:I[18828,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js","/developer/_next/static/chunks/2c3uypkdz9p-f.js","/developer/_next/static/chunks/1_m-ef-hqjlsl.js","/developer/_next/static/chunks/3jz5a67n3prk_.js"],"OaNlpTutorial"]
+9:C
+10:Tf8a,
+The character-tokenizer × GRU cell of the
+[NLP tutorial matrix](/oa/ml/tutorials/nlp) — same 576-character corpus, same
+300-step recipe and captured training lifecycle. This entry selects
+the tokenizer and model shown below. See
+[`tu_nlp_char_rnn`](/oa/ml/tutorials/nlp/char-rnn) for the full
+walkthrough.
+
+## This cell
+
+| | |
+| --- | --- |
+| Tokenizer | the 27-token character vocabulary (`CharSampler`) — accuracy is comparable within Char rows only |
+| Model | `Embedding(27,32) → GRU(64) → Linear(64,27)` |
+| Parameters | 21,435 |
+| Optimizer | AdamW(lr=0.01) — the canonical recipe |
+
+The loop is a prepare/record pair per step — `GradientTape` → `cross_entropy` → `backward` → AdamW —
+driven by `oa::ml::Training`, so the whole run is one captured GPU program replayed
+299 times (19 nodes for this model).
+
+## Measured — Surface Laptop 5 (ADL GT2)
+
+![Character × GRU training loss](/developer/images/oa-sdk/sdk/rs/tutorials/ml/nlp/tu_nlp_char_gru/asset/training-curve.png)
+
+Canonical 300-step training loss, recorded by this tutorial.
+
+| Loss init→final | Accuracy | Program nodes | Wall ms/step | Token/s |
+| --- | --- | --- | --- | --- |
+| 3.293→0.183 | 92.8% | 19 | 13.22 | 77.5K |
+
+Reference generation on the default recipe (asserted by the tutorial):
+
+```text
+prompt:    "to be"
+generated: "to be or not to be that is the question whether tis nobler in the mind to suffer the "
+```
+
+## Run
+
+```bash
+cargo run --release --example tu_nlp_char_gru
+cargo run --release --example tu_nlp_char_gru -- --plot src/rs/tutorials/ml/nlp/tu_nlp_char_gru/asset/training-curve.png
+```
+
+On the default recipe the tutorial self-tests: loss regime, accuracy
+floor, exact reference generation, and `.oam` checkpoint round-trip.
+
+## Terminal output
+
+Recorded canonical 300-step run on Intel Iris Xe (ADL GT2), Mesa 26.2.7.
+Startup logs, intermediate progress updates and the plot-save path are
+omitted. Timings vary by run; these are not new benchmark baselines.
+
+```console
+╔══════════════════════════════════════════════════════════════════╗
+║  OA Tutorial — Char GRU · all-position LM (autograd)             ║
+╚══════════════════════════════════════════════════════════════════╝
+
+tokenizer: character · vocab=27 (a-z + space)
+Task: dense next-character prediction at every position
+
+Model: Embedding(27,32) → GRU(64) → Linear(64,27)
+params: 21435    Optimizer: AdamW(lr=0.01)
+
+
+  300/300 |██████████| 4.05s · 13.50 ms/step · 4.74K sample/s · 75.87K character token/s · 75.87K character/s · loss: 0.1831
+
+Summary:
+  loss: initial 3.292559 · final 0.183084 · mean 0.421002
+  Wall: 13.50 ms/step · 4.74K sample/s · 75.87K character token/s · 75.87K character/s
+  GPU (char_gru_training_step): mean 12.538 ms/step · p50 10.199 · p95 19.804 · min 7.872 · max 21.720 · 5.10K sample/s · 81.67K character token/s · 81.67K character/s · wall-GPU gap 7%
+  run: 4.05s · 300 steps · batch 64 · sequence 16 character token/sample
+
+Evaluation:
+  Random-loss baseline ln(27) = 3.2958
+  loss: evaluation 0.179721 · last training 0.183084
+  character-token accuracy: 92.8%
+
+Generation:
+  prompt: "to be"
+  generated: "to be or not to be that is the question whether tis nobler in the mind to suffer the "
+program: 19 nodes · 1 recording · 299 cache hits · 0 uploads
+```
+
+## Source
+
+- [`tu_nlp_char_gru.rs`](https://github.com/realminc/oasdk/blob/v0.22.0/src/rs/tutorials/ml/nlp/tu_nlp_char_gru/tu_nlp_char_gru.rs)
+- Shared helpers: `../_byte_common.rs` / `../_bpe_common.rs` (Byte/BPE entries); Char entries are standalone
+- [Suite README](/oa/ml/tutorials/nlp)
+- Python peer: [`src/py/tutorials/ml/nlp/tu_nlp_char_gru`](/oa/ml/tutorials/nlp/char-gru)
+11:Tfac,
+The character-tokenizer × GRU cell of the
+[NLP tutorial matrix](/oa/ml/tutorials/nlp) — same 576-character corpus, same
+300-step recipe and captured training lifecycle. This entry selects
+the tokenizer and model shown below. See
+[`tu_nlp_char_rnn`](/oa/ml/tutorials/nlp/char-rnn) for the full
+walkthrough.
+
+## This cell
+
+| | |
+| --- | --- |
+| Tokenizer | the 27-token character vocabulary (`CharSampler`) — accuracy is comparable within Char rows only |
+| Model | `Embedding(27,32) → GRU(64) → Linear(64,27)` |
+| Parameters | 21,435 |
+| Optimizer | AdamW(lr=0.01) — the canonical recipe |
+
+The loop is a `prepare`/`record` pair per step — `GradientTape` → `cross_entropy` → `backward` → AdamW —
+driven by `oa.ml.Training`, so the whole run is one captured GPU program replayed
+299 times (19 nodes for this model).
+
+## Measured — Surface Laptop 5 (ADL GT2)
+
+![Character × GRU training loss](/developer/images/oa-sdk/sdk/py/tutorials/ml/nlp/tu_nlp_char_gru/asset/training-curve.png)
+
+Canonical 300-step training loss, recorded by this tutorial.
+
+| Loss init→final | Accuracy | Program nodes | Wall ms/step | Token/s |
+| --- | --- | --- | --- | --- |
+| 3.293→0.183 | 92.8% | 19 | 13.22 | 77.5K |
+
+Reference generation on the default recipe (asserted by the tutorial):
+
+```text
+prompt:    "to be"
+generated: "to be or not to be that is the question whether tis nobler in the mind to suffer the "
+```
+
+## Run
+
+```bash
+python3 src/py/tutorials/ml/nlp/tu_nlp_char_gru/tu_nlp_char_gru.py
+# render the loss curve into asset/
+python3 src/py/tutorials/ml/nlp/tu_nlp_char_gru/tu_nlp_char_gru.py --plot src/py/tutorials/ml/nlp/tu_nlp_char_gru/asset/training-curve.png
+```
+
+On the default recipe the tutorial self-tests: loss regime, accuracy
+floor, exact reference generation, and `.oam` checkpoint round-trip.
+
+## Terminal output
+
+Recorded canonical 300-step run on Intel Iris Xe (ADL GT2), Mesa 26.2.7.
+Startup logs, intermediate progress updates and the plot-save path are
+omitted. Timings vary by run; these are not new benchmark baselines.
+
+```console
+╔══════════════════════════════════════════════════════════════════╗
+║  OA Tutorial — Char GRU · all-position LM (autograd)             ║
+╚══════════════════════════════════════════════════════════════════╝
+
+tokenizer: character · vocab=27 (a-z + space)
+Task: dense next-character prediction at every position
+
+Model: Embedding(27,32) → GRU(64) → Linear(64,27)
+params: 21435    Optimizer: AdamW(lr=0.01)
+
+
+  300/300 |██████████| 5.30s · 17.68 ms/step · 3.62K sample/s · 57.93K character token/s · loss: 0.1831
+
+Summary:
+  loss: initial 3.292559 · final 0.183084 · mean 0.421002
+  Wall: 17.68 ms/step · 3.62K sample/s · 57.92K character token/s
+  GPU (char_gru_training_step): mean 14.931 ms/step · p50 14.321 · p95 25.787 · min 8.129 · max 34.068 · 4.29K sample/s · 68.58K character token/s · wall-GPU gap 16%
+  run: 5.30s · 300 steps · batch 64 · sequence 16 character token/sample
+
+Evaluation:
+  Random-loss baseline ln(27) = 3.2958
+  loss: evaluation 0.179721 · last training 0.183084
+  character-token accuracy: 92.8%
+
+Generation:
+  prompt: "to be"
+  generated: "to be or not to be that is the question whether tis nobler in the mind to suffer the "
+program: 19 nodes · 1 recording · 299 cache hits · 0 uploads
+```
+
+## Source
+
+- [`tu_nlp_char_gru.py`](https://github.com/realminc/oasdk/blob/v0.22.0/src/py/tutorials/ml/nlp/tu_nlp_char_gru/tu_nlp_char_gru.py)
+- Shared training loop: [`../_nlp_common.py`](https://github.com/realminc/oasdk/blob/v0.22.0/src/py/tutorials/ml/nlp/_nlp_common.py)
+- [Suite README](/oa/ml/tutorials/nlp)
+- Rust peer: [`src/rs/tutorials/ml/nlp/tu_nlp_char_gru`](/oa/ml/tutorials/nlp/char-gru)
+5:["$","$Lf",null,{"page":{"slug":"char-gru","href":"/oa/ml/tutorials/nlp/char-gru","rust":{"path":"src/rs/tutorials/ml/nlp/tu_nlp_char_gru/tu_nlp_char_gru.md","title":"tu_nlp_char_gru — Character × GRU","sha256":"492a2fa166a1541f18c028b23d9150b6ea63f2f1a27b65fd107652f8830ea5b2","url":"https://github.com/realminc/oasdk/blob/v0.22.0/src/rs/tutorials/ml/nlp/tu_nlp_char_gru/tu_nlp_char_gru.md","markdown":"$10"},"python":{"path":"src/py/tutorials/ml/nlp/tu_nlp_char_gru/tu_nlp_char_gru.md","title":"tu_nlp_char_gru — Character × GRU","sha256":"a9511d1f594a9cba20ad462c9f0683cb437d8d5fb6bc714e27592bbfb90cc6f0","url":"https://github.com/realminc/oasdk/blob/v0.22.0/src/py/tutorials/ml/nlp/tu_nlp_char_gru/tu_nlp_char_gru.md","markdown":"$11"}}}]
+b:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+12:I[27201,["/developer/_next/static/chunks/0ehjiuuxbbhq9.js","/developer/_next/static/chunks/3_1qqm7j1xc1-.js"],"IconMark"]
+8:null
+d:[["$","title","0",{"children":"Realm | Developer Documentation"}],["$","meta","1",{"name":"description","content":"Developer documentation for OA and Vk, with API references, tutorials, examples, and benchmarks."}],["$","meta","2",{"name":"keywords","content":"realm,Vulkan,GPU compute,GPU-first compute,documentation,machine learning,vision,audio,Ui,plotting,post-quantum,dilithium"}],["$","meta","3",{"property":"og:title","content":"Realm | Developer Documentation"}],["$","meta","4",{"property":"og:description","content":"Developer documentation for OA and Vk, with API references, tutorials, examples, and benchmarks."}],["$","meta","5",{"property":"og:url","content":"https://realminc.github.io/developer"}],["$","meta","6",{"property":"og:site_name","content":"Realm"}],["$","meta","7",{"property":"og:locale","content":"en_US"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","10",{"name":"twitter:title","content":"Realm | Developer Documentation"}],["$","meta","11",{"name":"twitter:description","content":"Developer documentation for OA and Vk, with API references, tutorials, examples, and benchmarks."}],["$","link","12",{"rel":"icon","href":"/developer/favicon.svg","type":"image/svg+xml"}],["$","link","13",{"rel":"icon","href":"/developer/favicon.ico","sizes":"any"}],["$","link","14",{"rel":"icon","href":"/developer/favicon-192.png","sizes":"192x192","type":"image/png"}],["$","link","15",{"rel":"icon","href":"/developer/favicon-512.png","sizes":"512x512","type":"image/png"}],["$","link","16",{"rel":"apple-touch-icon","href":"/developer/apple-touch-icon.png"}],["$","$L12","17",{}]]
